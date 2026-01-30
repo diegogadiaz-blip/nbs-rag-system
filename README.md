@@ -1,6 +1,6 @@
 # RAG System for Wetlands and Nature Based Solutions Research Analysis
 
-A sophisticated Python-based RAG (Retrieval-Augmented Generation) system for extracting and analyzing information from research papers about wetlands and Nature-Based Solutions. The system uses local LLMs via Ollama to process PDF documents and JSON data, extracting structured information into Excel spreadsheets.
+A Python-based RAG (Retrieval-Augmented Generation) system for extracting and analyzing information from research papers about wetlands and Nature-Based Solutions. The system uses local LLMs via Ollama to process PDF documents and JSON data, extracting structured information into Excel spreadsheets.
 
 ##  Overview
 
@@ -142,6 +142,7 @@ For questions, issues, or collaborations, please open an issue on GitHub.
 **Version**: 2.0  
 **Last Updated**: January 2026  
 **Status**: Active Development
+
 
 
 
