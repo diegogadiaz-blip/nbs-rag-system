@@ -81,5 +81,4 @@ System_RAG_Public_Repo/
 
 ## License
 
-Add a license file if you plan to share or reuse this code publicly.
 Apache License 2.0
