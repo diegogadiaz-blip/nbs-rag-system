@@ -1,6 +1,6 @@
 # RAG v12rc for NBS Literature Extraction
 
-A privacy-aware Retrieval-Augmented Generation (RAG) pipeline for extracting structured information from scientific PDFs about nature-based solutions (NBS).
+A Retrieval-Augmented Generation (RAG) pipeline for extracting structured information from scientific PDFs about nature-based solutions (NBS).
 
 This repository contains only:
 - `System_RAG.py`
@@ -15,14 +15,6 @@ This repository contains only:
 - Cosine-based validation of extracted answers
 - Excel output writing with per-field validation labels
 
-## Privacy Behavior
-
-The script includes privacy mode for logs:
-- `RAG_PRIVACY_MODE=1` (default): anonymizes logged PDF names and DOIs using stable hashes
-- `--privacy` / `--no-privacy`: CLI override
-
-Important:
-- Do not commit real `.env` files, private datasets, or sensitive outputs in public repositories.
 
 ## Requirements
 
